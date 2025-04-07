@@ -30,20 +30,19 @@ Build an app that allows for the simple organization of ideas and plans for a fa
 * FR3 - the ability to add a new guest by entering their name, adding them to list
 * FR4 - the ability to remove a guest
 
-* #### UC2: Manage menu and allergies sub-menu 
+#### UC2: Manage menu and allergies sub-menu 
 * FR5 - the user should be able to navigate to the menu tab
 * FR6 - The user can assign who is bringing each dish
 * FR7 - should be a drop-down or similar function with specify allergy information
 * Add a new dish by entering the dish name, the person bringing it, and any allergy information.
 * Remove an existing dish by entering its name.
 
-
-* #### UC3: Manage the venue
+#### UC3: Manage the venue
 * FR10 - the user should be able to navigate to the venue tab
 * FR11 - ability to view all the information about the venue in the tab
 * FR12 - user should be able to add or delete or otherwise modify the venue information
 
-* #### UC4: Manage budget
+#### UC4: Manage budget
 * FR13 - the user should be able to navigate to the budget tab
 * FR14 - in here should be the option to view the total budget as a table (or similar)
 * FR15 - the user will have the ability to set or otherwise modify the total budget
