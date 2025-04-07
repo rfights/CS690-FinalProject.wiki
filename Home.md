@@ -37,13 +37,13 @@ Build an app that allows for the simple organization of ideas and plans for a fa
 * FR9 - [ability to remove an existing dish](https://github.com/rfights/CS690-FinalProject/issues/11)
 
 #### UC3: Manage the venue
-* FR10 - [the user should be able to navigate to the venue tab]
-* FR11 - [ability to view all the information about the venue in the tab]
-* FR12 - [user should be able to add or delete or otherwise modify the venue information]
+* FR10 - [the user should be able to navigate to the venue tab](https://github.com/rfights/CS690-FinalProject/issues/12)
+* FR11 - [ability to view all the information about the venue in the tab](https://github.com/rfights/CS690-FinalProject/issues/13)
+* FR12 - [user should be able to add or delete or otherwise modify the venue information](https://github.com/rfights/CS690-FinalProject/issues/14)
 
 #### UC4: Manage budget
-* FR13 - the user should be able to navigate to the budget tab
-* FR14 - in here should be the option to view the total budget as a table (or similar)
-* FR15 - the user will have the ability to set or otherwise modify the total budget
-* FR16 - with the total budget, an automated tracker that automatically recalculates and gives a new net total when adding an expense
-* FR17 - the ability to add an expense
+* FR13 - [the user should be able to navigate to the budget tab](https://github.com/rfights/CS690-FinalProject/issues/15)
+* FR14 - [in here should be the option to view the total budget as a table (or similar)](https://github.com/rfights/CS690-FinalProject/issues/16)
+* FR15 - [the user will have the ability to set or otherwise modify the total budget](https://github.com/rfights/CS690-FinalProject/issues/17)
+* FR16 - [with the total budget, an automated tracker that automatically recalculates and gives a new net total when adding an expense](https://github.com/rfights/CS690-FinalProject/issues/18)
+* FR17 - [the ability to add an expense](https://github.com/rfights/CS690-FinalProject/issues/19)
