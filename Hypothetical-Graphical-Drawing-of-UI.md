@@ -1,1 +1,0 @@
-Hypothetical Graphical Drawing as if there was a UI
