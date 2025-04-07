@@ -10,3 +10,6 @@ Business requirement: create an app that allows the organization of ideas and pl
 Use cases:
 
 Functional and non-functional requirements as issues with the appropriate priorities set Under each use case on the main wiki page, the corresponding functional and non-functional requirements are listed with links
+
+Constraints:
+The only constraint for this project is that you have to use dotnet version 8 and produce a console project as the user interface.
