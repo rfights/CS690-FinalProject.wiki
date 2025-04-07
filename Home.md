@@ -1,6 +1,4 @@
-# Requirements Phase
-
-**The assigned scenario:**
+# The assigned scenario:
 
 Morning
 
