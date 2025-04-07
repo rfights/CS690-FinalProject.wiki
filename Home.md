@@ -8,5 +8,5 @@ organization of ideas and plans for a family reunion, specifically for menu, foo
 
 ## Use cases
 * user will be able to log necessary information 
-* print pages
+* [print pages](https://github.com/rfights/CS690-FinalProject/issues/2)
 * auto-updating budget log 
