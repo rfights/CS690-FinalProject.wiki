@@ -24,6 +24,14 @@ Evening
 Build an app that allows for the simple organization of ideas and plans for a family reunion, specifically for menu, food allergies, guest list, venue, and a way to track budget all in one place.
 
 ## Use cases
-* user will be able to log necessary information 
-* [print pages](https://github.com/rfights/CS690-FinalProject/issues/2)
-* auto-updating budget log 
+### 
+UC1: 
+* FR1 - 
+
+UC2:
+* 
+
+
+
+
+
