@@ -47,3 +47,7 @@ Build an app that allows for the simple organization of ideas and plans for a fa
 * FR15 - [the user will have the ability to set or otherwise modify the total budget](https://github.com/rfights/CS690-FinalProject/issues/17)
 * FR16 - [with the total budget, an automated tracker that automatically recalculates and gives a new net total when adding an expense](https://github.com/rfights/CS690-FinalProject/issues/18)
 * FR17 - [the ability to add an expense](https://github.com/rfights/CS690-FinalProject/issues/19)
+
+** Constraints
+* Required use of dotnet version 8
+* Produce a console project as the user interface
