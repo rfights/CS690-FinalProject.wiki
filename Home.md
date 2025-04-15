@@ -45,8 +45,8 @@ Build an app that allows for the simple organization of ideas and plans for a fa
 * FR17 - [the ability to add an expense](https://github.com/rfights/CS690-FinalProject/issues/19)
 
 #### UC5: Navigation
-* FR18 - [the user should be able to navigate to each subpage from the main page]
-* FR19 - [the user should be able to navigate back to the main page from each subpage]
+* FR18 - [the user should be able to navigate to each subpage from the main page](https://github.com/rfights/CS690-FinalProject/issues/20)
+* FR19 - [the user should be able to navigate back to the main page from each subpage](https://github.com/rfights/CS690-FinalProject/issues/21)
 
 ## Constraints
 * Required use of dotnet version 8
