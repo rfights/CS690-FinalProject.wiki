@@ -25,28 +25,28 @@ Build an app that allows for the simple organization of ideas and plans for a fa
 
 ## Use cases
 ### UC1: Manage guest list
-* FR1 - [the user can navigate to the "Guest List" tab](https://github.com/rfights/CS690-FinalProject/issues/3)
 * FR2 - [the user can view the current list of guests](https://github.com/rfights/CS690-FinalProject/issues/4)
 * FR3 - [the ability to add a new guest by entering their name, adding them to list](https://github.com/rfights/CS690-FinalProject/issues/5)
 * FR4 - [the ability to remove a guest](https://github.com/rfights/CS690-FinalProject/issues/6)
 
 #### UC2: Manage menu and allergies sub-menu
-* FR5 - [the user should be able to navigate to the menu tab](https://github.com/rfights/CS690-FinalProject/issues/7)
 * FR7 - [should be a function to add specify allergy information](https://github.com/rfights/CS690-FinalProject/issues/9)
 * FR8 - [ability to add a new dish by entering the dish name and the person bringing it](https://github.com/rfights/CS690-FinalProject/issues/10)
 * FR9 - [ability to remove an existing dish](https://github.com/rfights/CS690-FinalProject/issues/11)
 
 #### UC3: Manage the venue
-* FR10 - [the user should be able to navigate to the venue tab](https://github.com/rfights/CS690-FinalProject/issues/12)
 * FR11 - [ability to view all the information about the venue in the tab](https://github.com/rfights/CS690-FinalProject/issues/13)
 * FR12 - [user should be able to add or delete or otherwise modify the venue information](https://github.com/rfights/CS690-FinalProject/issues/14)
 
 #### UC4: Manage budget
-* FR13 - [the user should be able to navigate to the budget tab](https://github.com/rfights/CS690-FinalProject/issues/15)
 * FR14 - [in here should be the option to view the total budget as a table (or similar)](https://github.com/rfights/CS690-FinalProject/issues/16)
 * FR15 - [the user will have the ability to set or otherwise modify the total budget](https://github.com/rfights/CS690-FinalProject/issues/17)
 * FR16 - [with the total budget, an automated tracker that automatically recalculates and gives a new net total when adding an expense](https://github.com/rfights/CS690-FinalProject/issues/18)
 * FR17 - [the ability to add an expense](https://github.com/rfights/CS690-FinalProject/issues/19)
+
+#### UC5: Navigation
+* FR18 - [the user should be able to navigate to each subpage from the main page]
+* FR19 - [the user should be able to navigate back to the main page from each subpage]
 
 ## Constraints
 * Required use of dotnet version 8
