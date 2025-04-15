@@ -30,7 +30,7 @@ Build an app that allows for the simple organization of ideas and plans for a fa
 * FR3 - [the ability to add a new guest by entering their name, adding them to list](https://github.com/rfights/CS690-FinalProject/issues/5)
 * FR4 - [the ability to remove a guest](https://github.com/rfights/CS690-FinalProject/issues/6)
 
-#### UC2: Manage menu and allergies sub-menu]
+#### UC2: Manage menu and allergies sub-menu
 * FR5 - [the user should be able to navigate to the menu tab](https://github.com/rfights/CS690-FinalProject/issues/7)
 * FR7 - [should be a function to add specify allergy information](https://github.com/rfights/CS690-FinalProject/issues/9)
 * FR8 - [ability to add a new dish by entering the dish name and the person bringing it](https://github.com/rfights/CS690-FinalProject/issues/10)
