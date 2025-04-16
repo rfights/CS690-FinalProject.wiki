@@ -48,6 +48,10 @@ Build an app that allows for the simple organization of ideas and plans for a fa
 * FR18 - [the user should be able to navigate to each subpage from the main page](https://github.com/rfights/CS690-FinalProject/issues/20)
 * FR19 - [the user should be able to navigate back to the main page from each subpage](https://github.com/rfights/CS690-FinalProject/issues/21)
 
+### UC6: Navigation
+* NFR1 - [the user should be able to navigate to each subpage from the main page](https://github.com/rfights/CS690-FinalProject/issues/20)
+* NFR2 - [the user should be able to navigate back to the main page from each subpage](https://github.com/rfights/CS690-FinalProject/issues/21)
+
 ## Constraints
 * Required use of dotnet version 8
 * Produce a console project as the user interface
