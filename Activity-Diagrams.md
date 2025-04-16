@@ -7,6 +7,7 @@
 
 
 #### UC3: Manage the venue
+![UC3](https://github.com/user-attachments/assets/f54c5e3f-abcd-4131-af7c-807439727ff7)
 
 
 #### UC4: Manage budget
