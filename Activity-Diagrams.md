@@ -12,3 +12,7 @@
 
 #### UC4: Manage budget
 ![UC4](https://github.com/user-attachments/assets/34e64b37-5af4-49cc-812a-75df3010ceb3)
+
+
+#### UC5: Navigation
+![Navigation](https://github.com/user-attachments/assets/a2737476-22c1-49c9-9e95-333fd58bfc5e)
