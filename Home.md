@@ -37,6 +37,7 @@ Build an app that allows for the simple organization of ideas and plans for a fa
 ### UC3: Manage the venue
 * FR11 - [ability to view all the information about the venue in the tab](https://github.com/rfights/CS690-FinalProject/issues/13)
 * FR12 - [user should be able to add or delete or otherwise modify the venue information](https://github.com/rfights/CS690-FinalProject/issues/14)
+  * NFR3 - [notes should save within five seconds of entry](https://github.com/rfights/CS690-FinalProject/issues/22)
 
 ### UC4: Manage budget
 * FR14 - [in here should be the option to view the total budget as a table (or similar)](https://github.com/rfights/CS690-FinalProject/issues/16)
@@ -44,13 +45,11 @@ Build an app that allows for the simple organization of ideas and plans for a fa
 * FR16 - [with the total budget, an automated tracker that automatically recalculates and gives a new net total when adding an expense](https://github.com/rfights/CS690-FinalProject/issues/18)
 * FR17 - [the ability to add an expense](https://github.com/rfights/CS690-FinalProject/issues/19)
 
-### UC5: Navigation
-* FR18 - [the user should be able to navigate to each subpage from the main page](https://github.com/rfights/CS690-FinalProject/issues/20)
-* FR19 - [the user should be able to navigate back to the main page from each subpage](https://github.com/rfights/CS690-FinalProject/issues/21)
-
 ### UC6: Navigation
-* NFR1 - [the user should be able to navigate to each subpage from the main page](https://github.com/rfights/CS690-FinalProject/issues/20)
+* FR1 - [the user should be able to navigate to each subpage from the main page](https://github.com/rfights/CS690-FinalProject/issues/20)
 * NFR2 - [the user should be able to navigate back to the main page from each subpage](https://github.com/rfights/CS690-FinalProject/issues/21)
+
+* NFR4 - [app should be accessible offline](https://github.com/rfights/CS690-FinalProject/issues/23)
 
 ## Constraints
 * Required use of dotnet version 8
