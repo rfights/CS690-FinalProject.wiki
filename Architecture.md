@@ -4,4 +4,4 @@ A layered structure with three main layers, the presentation layer handles UI, t
 
 
 ***
-(might be a good idea to later add error handling layer, and break each feature into separate class)
+(note to self: might be a good idea to later add error handling layer, and break each feature into separate class)
