@@ -8,47 +8,47 @@ Please Enter Your Choice:
 ***
 
 # Guest List Menu
-1. Modify
+1. Add
 
 ## Modify Guest List Menu
 [enter name]
 1. Confirm
-2. Discard
+2. Cancel
 3. Return to Main Menu
 
 Please Enter Your Choice:
 ***
 # Menu List Menu
-1. Modify
+1. Add
 
 ## Modify Menu List Menu
 [enter food, enter name, enter allergen or N/A]
 1. Confirm
-2. Discard
+2. Cancel
 3. Return to Main Menu
 
 Please Enter Your Choice:
 ***
 
 # Budget Menu
-1. Modify
+1. Add
 
 ## Modify Budget Menu
 [enter expense, enter sum]
 1. Confirm
-2. Discard
+2. Cancel
 3. Return to Main Menu
 
 Please Enter Your Choice:
 ***
 
 # Venue Info Menu
-1. Modify
+1. Add
 
 ## Modify Venue Info Menu
 [enter information]
 1. Confirm
-2. Discard
+2. Cancel
 3. Return to Main Menu
 
 Please Enter Your Choice:
