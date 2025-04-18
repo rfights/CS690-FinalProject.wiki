@@ -1,1 +1,1 @@
-tbd
+This document conveys how to replicate the development environment for this product.
