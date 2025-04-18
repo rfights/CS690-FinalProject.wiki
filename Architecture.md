@@ -1,6 +1,6 @@
 A layered structure with three main layers, the presentation layer handles UI, the logic layer handles function, data layer stores the data.
-![Arc1](https://github.com/user-attachments/assets/a671b7c9-db2f-4d63-b720-7cddb0f0b389)
 
+![4](https://github.com/user-attachments/assets/35e77b63-e6ce-4ccb-bbbe-f7df363c1b21)
 
 
 ***
