@@ -1,1 +1,1 @@
-This document will guide a user on how to run and run through the application.
+This document will guide a user on how to run and use the application.
