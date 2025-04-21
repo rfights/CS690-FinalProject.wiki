@@ -36,7 +36,7 @@ Build an app that allows for the simple organization of ideas and plans for a fa
 
 ### UC3: Manage the venue
 * FR11 - [ability to view all the information about the venue in the tab](https://github.com/rfights/CS690-FinalProject/issues/13)
-* FR12 - [user should be able to add or delete or otherwise modify the venue information](https://github.com/rfights/CS690-FinalProject/issues/14)
+* FR12 - [user should be able to add venue information](https://github.com/rfights/CS690-FinalProject/issues/14)
   * NFR3 - [notes should save within five seconds of entry](https://github.com/rfights/CS690-FinalProject/issues/22)
 
 ### UC4: Manage budget
