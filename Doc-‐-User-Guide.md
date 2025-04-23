@@ -30,7 +30,7 @@ This document will guide a user on how to run and use the application.
 ![4](https://github.com/user-attachments/assets/ab3605f9-e878-4822-99e8-97e100b1397e)
  * type 1 and press enter to add a dish to the menu
    * you will be prompted to type a dish name, then who is bringing the dish, then any relevant allergen information that the dish might include
- * type 2 to bring up the allergies window, this window will bring up any allergens that are being brought (note: this feature is being modified for future releases to be more efficient)
+ * type 2 to bring up the allergies window, this window will bring up any allergens that are being brought
  * type 3 to return to main menu
 
 
@@ -48,7 +48,6 @@ This menu will list the venue and any information below it
 
  * type 1 to set a running budget total, the expenses will be automatically subtracted from this total
  * type 2 to add an expense, it will ask you to enter the name of the expense and then the dollar amount (adding "$" is not necessary, all amounts are in USD by default)
-`(Note ((BUG)): entering anything other than a number when asked for the dollar amount of the expense will cause the application to crash)`
  * type 3 to return to main menu
 
 
