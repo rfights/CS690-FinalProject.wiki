@@ -50,6 +50,8 @@ Build an app that allows for the simple organization of ideas and plans for a fa
   * NFR2 - [the user should be able to navigate back to the main page from each subpage](https://github.com/rfights/CS690-FinalProject/issues/21)
   * NFR4 - [app should be accessible offline](https://github.com/rfights/CS690-FinalProject/issues/23)
 
+  * NFR 5 - [the user should be able to save info on closing](https://github.com/rfights/CS690-FinalProject/issues/29)
+
 ## Constraints
 * Required use of dotnet version 8
 * Produce a console project as the user interface
