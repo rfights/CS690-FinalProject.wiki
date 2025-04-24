@@ -51,6 +51,7 @@ Build an app that allows for the simple organization of ideas and plans for a fa
   * NFR4 - [app should be accessible offline](https://github.com/rfights/CS690-FinalProject/issues/23)
 
   * NFR 5 - [the user should be able to save info on closing](https://github.com/rfights/CS690-FinalProject/issues/29)
+  * NFR 6 - [make menu vertical and allow for arrow key useage in addition to number selection](https://github.com/rfights/CS690-FinalProject/issues/30)
 
 ## Constraints
 * Required use of dotnet version 8
